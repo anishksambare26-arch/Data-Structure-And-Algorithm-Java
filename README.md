@@ -26,7 +26,7 @@ Dynamic Programming
 
 📈 Progress
 
-Problems solved: 53/100
+Problems solved: 54/100
 
 Language: Java
 
